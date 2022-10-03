@@ -14,3 +14,5 @@ Cerebellum: Representing 3-dimensional space, however unimportant it may be in t
 
 Dopamine System: Exploration, reward and approach are essential for the development of any brain, biological or otherwise. It's such a simple yet universally applicable system that replicating it is not only a foregone conclusion, but also essential for almost all the other substructures to work. 
 
+Each substructure will have it's own page on the wiki.
+To learn how these different structures will be mutually integrated [click here](link)
