@@ -10,7 +10,7 @@ Hierarchical models render neurons in the following order
 graph LR;
     classDef activ stroke:#F6BE00, stroke-width: 2px;
 
-    a1((a1)):::activ-->b1((b1));
+    a1((a1))-->b1((b1));
     a2((a2))-->b1;
     a3((a3))-->b1;
     a1-->b2((b2));
