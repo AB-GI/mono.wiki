@@ -62,6 +62,7 @@ Assume the same naming convention as in the first image. (a1, a2, a3, a4, b1, et
 Note that the connections are indicated by arrows. This is in order to show the direction in which the neural signal flows(obviously), which isn't necessary in a hierarchical NN graph.
 
 ![Step0 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308776006193153/Step0.png)
+<br></br>
 All neurons obviously start out with an (activation level)[link to dictionary entry] of 0.
 
 Now let's see what happens when we activate some input neurons.
