@@ -55,3 +55,45 @@ One "step" would be a full rendering of one layer in the NN, meaning going from 
 If we want to replicate the neural structure of the brain, we obviously can't limit ourselves to only sending signals one way, meaning that we can't rely on a predetermined hierarchical sequence for determining when which neurons get rendered.
 
 //explain rendering method and calculation sequence here
+
+This NN still looks like it's split into layers, but that's just to make naming and referencing easier in this example. 
+Assume the same naming convention as in the first image. (a1, a2, a3, a4, b1, etc...)
+Note that the connections are indicated by arrows. This is in order to show the direction in which the neural signal flows(obviously), which isn't necessary in a hierarchical NN graph.
+
+//graph0
+All neurons obviously start out with an (activation level)[link to dictionary entry] of 0.
+
+Now let's see what happens when we activate some input neurons.
+
+
+What happens in this first Step is the following: 
+    Substep 1: Starting values of all neurons are calculated. Further details in following Steps. (This amounts to nothing in the current step as all neurons had the previous activation level of zero)
+    Substep 2: New activation levels are calculated. The 2 input neurons a1 and a2 are fully activated (arbitrarily for simplicity). If you're unsure about why we're using binary neuron activation read (Digitising biological neurons)[link to chapter]
+    Substep 3: Signals are calculated. In this case a1 and a2 are activated above 1, meaning they fire an action potential. An action potential always has the signal strength of 1 in this context, and all connections have been set to have a conductance(link to dictionary) of 0.7 for simplicity. 
+
+//graph1
+
+(Other substeps, such as connections gradually weakening without use, connections being strengthened after use, and the effects of "global" neurotransmitters such as cortisol(link) won't be included in these examples)
+
+Now for Step 2:
+    (Unlabeled signal strength is always 0.7)
+    Substep 1: Starting values of all neurons are calculated. a1 and a2 fired an AP(action potential), meaning their activation levels were reset to 0. (This is just the starting point. They're still activated by the end of this step because they're arbitrarily activated again, same as in the previous step.)
+    Substep 2: Neuron activation levels are calculated. a1 and a2 are fully activated arbitrarily, b2 is fully activated because the total signal strength it received in the previous step is 1.4, which exceeds 1, while b2 is partially activated to 0.7 because that's the total signal strength it received. (Note that a neuron "being fully activated" and "firing an AP" mean the same thing in this context.)
+    Substep 3: Signals are calculated. a1 and a2 do the same thing as in Step1, b1 sends a  signal of 0.7 to c2 (again, all connections have a conductance of 0.7)
+
+//graph2
+
+Now for Step 3:
+    Substep 1: Starting values of all neurons are calculated. Everything is set to 0 except b2, which remains at 0.7 because it didn't get activated. (Activation levels wouldn't persist completely between steps in the final build, but they do here for the sake of simplicity)
+    Substep 2: Neuron activation levels are calculated.(This should start to be self-explanatory)
+    Substep 3: Signals are calculated.
+
+//graph3
+
+There are 2 more steps left in this illustration. Try to predict what they will look like, assuming that only a3 will be arbitrarily activated in each step.
+
+Step4:
+//graph4
+
+Step5:
+//graph5
