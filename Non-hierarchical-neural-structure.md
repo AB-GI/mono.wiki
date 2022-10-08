@@ -68,24 +68,24 @@ Now let's see what happens when we activate some input neurons.
 
 
 What happens in this first Step is the following:
-<br></br>
+<br></br><br></br>
     Substep 1: Starting values of all neurons are calculated. Further details in following Steps. (This amounts to nothing in the current step as all neurons had the previous activation level of zero)
-<br></br>
+<br></br><br></br>
     Substep 2: New activation levels are calculated. The 2 input neurons a1 and a2 are fully activated (arbitrarily for simplicity). If you're unsure about why we're using binary neuron activation read (Digitising biological neurons)[link to chapter]
-<br></br>
+<br></br><br></br>
     Substep 3: Signals are calculated. In this case a1 and a2 are activated above 1, meaning they fire an action potential. An action potential always has the signal strength of 1 in this context, and all connections have been set to have a conductance(link to dictionary) of 0.7 for simplicity.
-<br></br>
+<br></br><br></br>
 
 ![Step1 Image](https://cdn.discordapp.com/attachments/957352710766723132/1028308817525624852/Step1.png)
 
 (Other substeps, such as connections gradually weakening without use, connections being strengthened after use, and the effects of "global" neurotransmitters such as cortisol(link) won't be included in these examples)
-<br></br>
+<br></br><br></br>
 Now for Step 2:
     (Unlabeled signal strength is always 0.7)
     Substep 1: Starting values of all neurons are calculated. a1 and a2 fired an AP(action potential), meaning their activation levels were reset to 0. (This is just the starting point. They're still activated by the end of this step because they're arbitrarily activated again, same as in the previous step.)
-<br></br>
+<br></br><br></br>
     Substep 2: Neuron activation levels are calculated. a1 and a2 are fully activated arbitrarily, b2 is fully activated because the total signal strength it received in the previous step is 1.4, which exceeds 1, while b2 is partially activated to 0.7 because that's the total signal strength it received. (Note that a neuron "being fully activated" and "firing an AP" mean the same thing in this context.)
-<br></br>
+<br></br><br></br>
     Substep 3: Signals are calculated. a1 and a2 do the same thing as in Step1, b1 sends a  signal of 0.7 to c2 (again, all connections have a conductance of 0.7)
 <br></br>
 <br></br>
@@ -93,15 +93,18 @@ Now for Step 2:
 
 Now for Step 3:
     Substep 1: Starting values of all neurons are calculated. Everything is set to 0 except b2, which remains at 0.7 because it didn't get activated. (Activation levels wouldn't persist completely between steps in the final build, but they do here for the sake of simplicity)
+<br></br><br></br>
     Substep 2: Neuron activation levels are calculated.(This should start to be self-explanatory)
+<br></br><br></br>
     Substep 3: Signals are calculated.
+<br></br>
 
 ![Step3 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308955178487888/Step4.png)
 
 There are 2 more steps left in this illustration. Try to predict what they will look like, assuming that only a3 will be arbitrarily activated in each step.
 
-Step4:
+Step4:<br></br>
 ![Step4 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308955178487888/Step4.png)
 
-Step5:
+Step5:<br></br>
 ![Step5 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308991027183696/Step5.png)
