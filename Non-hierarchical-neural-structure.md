@@ -5,36 +5,8 @@ To explain what a non-hierarchical NN is, let's briefly summarize what defines a
 
 Hierarchical models render neurons in the following order
 
-```mermaid
+![basic NN](https://cdn.discordapp.com/attachments/957352710766723132/1029780363293245510/unknown.png)
 
-graph LR;
-    classDef activ stroke:#F6BE00, stroke-width: 2px;
-
-    a1((a1))-->b1((b1));
-    a2((a2))-->b1;
-    a3((a3))-->b1;
-    a1-->b2((b2));
-    a2-->b2;
-    a3-->b2;
-    a1-->b3((b3));
-    a2-->b3;
-    a3-->b3;
-    a1-->b4((b4));
-    a2-->b4;
-    a3-->b4;
-    b1-->c1((c1));
-    b2-->c1;
-    b3-->c1;
-    b4-->c1;
-    b1-->c2((c2));
-    b2-->c2;
-    b3-->c2;
-    b4-->c2;
-
-
-
-
-```
 Layer a -> layer b -> layer c -> etc.
 
 This seperation of layers creates no issues, assuming that information only flows one way.
