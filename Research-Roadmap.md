@@ -18,7 +18,7 @@ Once something has been sufficiently researched, we will write the corresponding
 1 - Nerves, Neurons, Thalamus, (mostly understood already except for Thalamus, hopefully trivial)
 
 2 - Cortisol system, UDS, predator DS, danger DS, Brainstem
-
+<br></br>
 tasks within angle brackets should be grouped together even if order changes[
 3? - Norepinephrine(Adrenalin) system, opt. Cerebellum (it's unclear how much the Cerebellum determines Adrenaline levels)
 
