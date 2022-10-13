@@ -31,7 +31,7 @@ If we want to replicate the neural structure of the brain, we obviously can't li
 This NN still looks like it's split into layers, but that's just to make naming and referencing easier in this example. 
 Assume the same naming convention as in the first image. (a1, a2, a3, a4, b1, etc...)
 <br></br>
-Note that the connections are indicated by arrows. This is in order to show the direction in which the neural signal flows(obviously), which isn't necessary in a hierarchical NN graph.
+Note that the connections are indicated by arrows. This is in order to show the direction in which the neural signal flows, which isn't necessary in a hierarchical NN graph.
 
 ![Step0 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308776006193153/Step0.png)
 <br></br>
