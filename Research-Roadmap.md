@@ -20,6 +20,7 @@ Once something has been sufficiently researched, we will write the corresponding
 2 - Cortisol system, UDS, predator DS, danger DS, Brainstem
 
 tasks within angle brackets should be grouped together even if order changes
+
 [
 3? - Norepinephrine(Adrenalin) system, opt. Cerebellum (it's unclear how much the Cerebellum determines Adrenaline levels)
 
