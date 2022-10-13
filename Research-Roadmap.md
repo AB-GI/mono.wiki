@@ -18,16 +18,17 @@ Once something has been sufficiently researched, we will write the corresponding
 1 - Nerves, Neurons, Thalamus, (mostly understood already except for Thalamus, hopefully trivial)
 
 2 - Cortisol system, UDS, predator DS, danger DS, Brainstem
-<br></br>
-tasks within angle brackets should be grouped together even if order changes[
+
+tasks within angle brackets should be grouped together even if order changes
+[
 3? - Norepinephrine(Adrenalin) system, opt. Cerebellum (it's unclear how much the Cerebellum determines Adrenaline levels)
 
 4? - Dopamine system (may have to be pushed back because of likely codependence on Cortex)
 
 5? - Serotonin system (likely just has to follow the Dopamine system in order)
 
-6 - Check other Neurotransmitters for relevance
-]
+6 - Check other Neurotransmitters for relevance]
+
 7 - Subcortical structures (anything that produces an inherent motivational response to "predetermined" stimuli, like an angry face inherently raising cortisol)
 
 8 - Downstream structures within neocortex (Anterior Cingulate Cortex?, etc.)
