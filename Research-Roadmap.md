@@ -3,9 +3,13 @@ Before we code anything we obviously need to research and understand what it is 
 However if an organism had a UDS without a Dopamine system, there wouldn't be any inherent issues. It could simply avoid the unfamiliar without doing any exploring. This is obviously unsuitable for complex organisms, but it illustrates how neural structures evolved on top of each other and thus always require the previously present structures to function.
 
 Without going into detail, here's another few "dependency" examples:
+
 -Musculature/ability to move > Nervous system
+
 -Nervous system > Cognitive system
+
 -Dopamine system > Serotonin system
+
 -Monoamine systems(Dop, Ser, ...) > Cortex
 
 Once something has been sufficiently researched, we will write the corresponding wiki entry, and if possible begin coding it.
