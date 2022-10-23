@@ -35,7 +35,7 @@ Note that the connections are indicated by arrows. This is in order to show the 
 
 ![Step0 image](https://cdn.discordapp.com/attachments/957352710766723132/1028308776006193153/Step0.png)
 <br></br>
-All neurons obviously start out with an (activation level)[link to dictionary entry] of 0.
+All neurons obviously start out with an (activation level)[https://github.com/AB-GI/mono/wiki/dictionary#activation-level] of 0.
 
 Now let's see what happens when we activate some input neurons.
 
@@ -44,7 +44,7 @@ What happens in this first Step is the following:
 <br></br><br></br>
     Substep 1: Starting values of all neurons are calculated. Further details in following Steps. (This amounts to nothing in the current step as all neurons had the previous activation level of zero)
 <br></br><br></br>
-    Substep 2: New activation levels are calculated. The 2 input neurons a1 and a2 are fully activated (arbitrarily for simplicity). If you're unsure about why we're using binary neuron activation read (Digitising biological neurons)[link to chapter]
+    Substep 2: New activation levels are calculated. The 2 input neurons a1 and a2 are fully activated (arbitrarily for simplicity). If you're unsure about why we're using binary neuron activation read [Digitising biological neurons](https://github.com/AB-GI/mono/wiki/digitising-biological-neurons)
 <br></br><br></br>
     Substep 3: Signals are calculated. In this case a1 and a2 are activated above 1, meaning they fire an action potential. An action potential always has the signal strength of 1 in this context, and all connections have been set to have a conductance(link to dictionary) of 0.7 for simplicity.
 <br></br><br></br>
