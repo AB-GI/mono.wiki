@@ -6,7 +6,7 @@ If you want to build a non-general AI that achieves a specific task, this is obv
 
 There's obviously always some top down element. If you eat something tasty, your tongue sends a signal to the brain that immediately gets converted to a dopamine signal, which of course directly strengthens the connections that were active during the dopamine response. This essentially functions the same way as normal ML rewards do.
 
-However, certain reward systems such as the dopamine and serotonin system, inherently respond to certain patterns in the [cortex](https://github.com/AB-GI/mono/wiki/Dictionary#cortex). Dopamine neurons inherently respond to cortical patterns that encode novelty/exporation/humor, while Serotonin neurons inherently respond to the cortical pattern that encodes the removal/overcoming of obstacles that were "blocking" the way to something the dopamine/approach system prioritised (essentially meaning power over reality).
+However, certain reward systems such as the dopamine and serotonin system, inherently respond to certain patterns in the [cortex](https://github.com/AB-GI/mono/wiki/Dictionary#cortex). Dopamine neurons inherently respond to cortical patterns that encode novelty/exploration/humor, while Serotonin neurons inherently respond to the cortical pattern that encodes the removal/overcoming of obstacles that were "blocking" the way to something the dopamine/approach system prioritised (essentially meaning power over reality).
 
 This phenomenon is what enables humans to explore/approach something until they understand it "sufficiently", meaning there are other things that seem more worth approaching. If the dopamine system didn't inherently respond to novelty, it would result in the approach system being entirely governed by simple reward seeking behavior, that would only be reigned in by simple [danger detection](https://github.com/AB-GI/mono/wiki/danger&unknown-detection). (This happens to be how most animals work due to their relative lack of cortical capacity)
 
@@ -57,7 +57,7 @@ If this is correct, it's still a challenge to figure out how exactly general dif
 
 ### Physical proximity detection
 
-Dopamine neurons connect cortical neurons that are both relatively physically close and relatively/completely unconnected. This would explain why humor is about bringing concepts together that are both at the same general level of abstraction while also being especially absurd, or in other words, especially inompatible in a "normal" sequence of thought.
+Dopamine neurons connect cortical neurons that are both relatively physically close and relatively/completely unconnected. This would explain why humor is about bringing concepts together that are both at the same general level of abstraction while also being especially absurd, or in other words, especially incompatible in a "normal" sequence of thought.
 
 Notes:
 
