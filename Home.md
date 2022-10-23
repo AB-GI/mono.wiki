@@ -11,6 +11,8 @@ This might seem like an inherently chaotic task, however there's a method to thi
 
 Brain structures, such as the cortex, thalamus, etc., all evolved on top of the previous one, in practise meaning the brainstem evolved on top of the nervous system, the hypothalamus on top of the brainstem, etc.
 
+For more information on substructures [click here](https://github.com/AB-GI/mono/wiki/substructures).
+
 This means, for example, that the brainstem can't exist without a nervous system, neither can the hypothalamus without a brainstem, etc.
 
 As you can see, the order of evolution, or the "dependency" order, is already quite evident just from looking at where structures are located relative to each other.
