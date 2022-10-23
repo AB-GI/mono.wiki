@@ -35,7 +35,7 @@ strengthening of activated neural connections
 
 <br></br>
 
-# Humor, Contrast, Novelty (further research needed)
+## Humor, Contrast, Novelty (further research needed)
 
 One of our most significant challenges. The dopamine system respond to "novel" concepts and connections, without having any memory of their own since that's all in the cortex. This means that the only way for this to work even in theory, is that dopamine neurons preferentially connect to cortical neurons that exhibit some physical pattern.
 
