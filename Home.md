@@ -2,7 +2,7 @@ The fundamental premise of ABGI is to get AI closer to general intelligence by r
 
 If you're primarily interested in what makes this project unique from others read about how we use [autonomous reward systems](https://github.com/AB-GI/mono/wiki/rewardsystems).
 
-Ideally we would just replicate the [cerebral cortex](https://github.com/AB-GI/mono/wiki/dictionary#cerebrum), key [monoamine systems](https://github.com/AB-GI/mono/wiki/dictionary#monoamines) such as dopamine and serotonin, the [stress+unknown detection systems](https://github.com/AB-GI/mono/wiki/panicsystem), and then be done with research since all the [cognitive functions](https://github.com/AB-GI/mono/wiki/rewardsystems) we want are inherent to those systems.
+Ideally we would just replicate the [cerebral cortex](https://github.com/AB-GI/mono/wiki/dictionary#cerebrum), key [monoamine systems](https://github.com/AB-GI/mono/wiki/dictionary#monoamines) such as dopamine and serotonin, the [stress+unknown detection systems](https://github.com/AB-GI/mono/wiki/danger&unknown-detection), and then be done with research since all the [cognitive functions](https://github.com/AB-GI/mono/wiki/rewardsystems) we want are inherent to those systems.
 
 The problem is that the brain simply isn't neatly divided in such a way.
 The dopamine system for one, is connected to almost every part of the brain, meaning if we want to replicate it without an endless amount of unexpected bugs, we need to research and understand every area it's connected to, which will ultimately amount to being the entire brain anyway.
