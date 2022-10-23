@@ -1,4 +1,6 @@
-The fundamental premise of ABGI is to get AI closer to general intelligence by replicating the structures that make it possible in the biological human brain.
+The fundamental premise of ABGI is to get AI closer to general intelligence by replicating the structures that make it possible in the biological human brain. 
+
+If you're primarily interested in what makes this project so unique from others [click here](https://github.com/AB-GI/mono/wiki/rewardsystems).
 
 Ideally we would just replicate the [cerebral cortex](https://github.com/AB-GI/mono/wiki/dictionary#cerebrum), key [monoamine systems](https://github.com/AB-GI/mono/wiki/dictionary#monoamines) such as dopamine and serotonin, the [stress+unknown detection systems](https://github.com/AB-GI/mono/wiki/panicsystem), and then be done with research since all the [cognitive functions](https://github.com/AB-GI/mono/wiki/rewardsystems) we want are inherent to those systems.
 
