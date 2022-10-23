@@ -1,6 +1,11 @@
+### Autonomous reward systems
+
+All neural networks that are currently being trained, no matter how impressive, still use imperative, or top-down
+
+
 ### Functions of the Dopamine System
 
-(Approach) Dopamine is the approach circuit. (further reseach needed)
+(Approach) Dopamine is the approach circuit. (further research needed)
 
 (Reward) Dopamine activation is created by subsystems for things that are inherently rewarding. (food - tongue receptors)
 
