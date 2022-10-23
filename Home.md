@@ -43,11 +43,3 @@ The final product should be an AI that uses its digital form to fulfill tasks th
 
 If this project sounds interesting to you, and you want to contribute, please read the introduction to [get started](https://github.com/AB-GI/mono/wiki/introduction).
 
-
-### top level entries:
--Writing the library
--Autonomous reward systems
--Inputs and Outputs (how the AI will see and communicate with the outside world)
--Substructures
- 
-
