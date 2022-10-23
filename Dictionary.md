@@ -16,7 +16,7 @@ Governs reward, approach, exploration, novelty. More detailed explanation [here]
 
 ### Serotonin
 
-Governs status, which is essentially power over reality / the ability to overcome obstacless.
+Governs status, which is essentially power over reality / the ability to overcome obstacles.
 An obstacle is something that's in the way of a target that was prioritised by the approach system, meaning there's no serotonin system without first having functioning approach circuitry.
 
 ### Oxytocin (verify if it's actually a monoamine)
