@@ -1,5 +1,3 @@
-# Tasks
-
 Our tasks are easily split into 2 categories, namely research and coding.
 
 Since we're currently at the start of the project the main portion is obviously going to be research, however there's plenty to do on both fronts regardless.
