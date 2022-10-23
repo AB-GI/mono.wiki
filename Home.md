@@ -17,7 +17,8 @@ As you might have already guessed based on the image, our initial order of resea
 
 Medulla -> Pons -> Midbrain -> etc. (These obviously have several substructures each)
 
-![image of mentioned brain structures should be here](https://upload.wikimedia.org/wikipedia/commons/c/cc/Basic_structures_of_the_brain_highlighted.png)
+![image of mentioned brain structures should be here]()
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Basic_structures_of_the_brain_highlighted.png" alt="drawing" width="6cm" height="6cm"/>
 
 (The thalamus might have evolved before the hypothalamus, more research needed.)
 
