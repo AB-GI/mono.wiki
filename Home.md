@@ -37,7 +37,7 @@ For example, the concept of "stick" has multiple ways of being observed.
 
 -You can move it in your hand, and notice that you can use it to poke at things, further verifying that it's a stick.
 
-This process would obviously be extremely difficult to do for an AI that can't move in the physical world, meaning we have to add as many input sources as possible, along with [other assistance](https://github.com/AB-GI/mono/wiki/learningprocess) to get its learning process off the ground.
+This process would obviously be extremely difficult to do for an AI that can't move in the physical world, meaning we have to add as many input sources as possible, along with [other assistance](https://github.com/AB-GI/mono/wiki/learning-process) to get its learning process off the ground.
 
 The final product should be an AI that uses its digital form to fulfill tasks that the user wants it to, that it's especially suited to. (Imagine an AI assistant sifting through a massive excel spreadsheet in seconds, doing something a human would've needed hours to do)
 
